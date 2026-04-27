@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخطة التسويقية - معاذ فارما</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- 
+    Palette Name: Turquoise Sea Dark Mode
+    Plan Summary: Full content implementation for Moaz Pharma Marketing Strategy. 
+    Design: Dark Mode, Sea Gradient, Animated Square Logo, Glowing Watermark.
+    Changes: Removed all charts per user request, expanded text content to be full and unabridged.
+    Technical Confirmation: NO SVG or Mermaid JS used.
+    -->
+
+    <style>
+        :root {
+            --sea-blue: #003366;
+            --turquoise: #00CED1;
+            --deep-sea: #001a33;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, var(--deep-sea) 0%, #004d4d 50%, var(--deep-sea) 100%);
+            background-attachment: fixed;
+            color: #e2e8f0;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--turquoise);
+            background: rgba(255, 255, 255, 0.08);
+            transform: translateY(-5px);
+        }
+
+        /* Animated Square Logo */
+        .moving-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 15px;
+            object-fit: cover;
+            animation: float 4s ease-in-out infinite;
+            box-shadow: 0 0 25px rgba(0, 206, 209, 0.5);
+            border: 3px solid var(--turquoise);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(3deg); }
+        }
+
+        /* Floating Glowing Watermark */
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            z-index: 9999;
+            width: 70px;
+            height: 70px;
+            border-radius: 12px;
+            background: rgba(0, 206, 209, 0.2);
+            backdrop-filter: blur(8px);
+            padding: 5px;
+            border: 1px solid var(--turquoise);
+            animation: glow 3s infinite alternate;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .watermark:hover {
+            transform: scale(1.1);
+        }
+
+        .watermark img {
+            width: 100%;
+            height: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px rgba(0, 206, 209, 0.3); }
+            to { box-shadow: 0 0 30px rgba(0, 206, 209, 0.9); }
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 0;
+            width: 60px;
+            height: 4px;
+            background: var(--turquoise);
+            border-radius: 2px;
+        }
+
+        .platform-badge {
+            background: var(--turquoise);
+            color: var(--deep-sea);
+            padding: 0.25rem 1rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+        }
+
+        .bullet-point::before {
+            content: "•";
+            color: var(--turquoise);
+            font-weight: bold;
+            margin-left: 8px;
+        }
+
+        .budget-circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 4px solid var(--turquoise);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: var(--turquoise);
+            margin: 0 auto 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Floating Watermark -->
+    <a href="https://shera3agency.com/" target="_blank" class="watermark" title="زيارة shera3 agency">
+        <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Logo Watermark">
+    </a>
+
+    <!-- Header Section -->
+    <header class="pt-20 pb-16 px-6 text-center">
+        <div class="flex justify-center mb-10">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="معاذ فارما" class="moving-logo">
+        </div>
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 text-white leading-tight">
+                الخطة التسويقية لمنتجات <br>
+                <span class="text-[#00CED1]">معاذ فارما</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-blue-100/70 font-light max-w-3xl mx-auto">
+                استراتيجية شاملة للمنتجات الطبية والجمالية
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+
+        <!-- Goals Section -->
+        <section class="mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-card p-8 text-center border-b-4 border-[#00CED1]">
+                    <div class="text-3xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-white">زيادة المبيعات</h3>
+                </div>
+                <div class="glass-card p-8 text-center border-b-4 border-[#00CED1]">
+                    <div class="text-3xl mb-4">📱</div>
+                    <h3 class="text-xl font-bold text-white">التوسع الرقمي</h3>
+                </div>
+                <div class="glass-card p-8 text-center border-b-4 border-[#00CED1]">
+                    <div class="text-3xl mb-4">👥</div>
+                    <h3 class="text-xl font-bold text-white">الوصول للجمهور المستهدف</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- General Strategy -->
+        <section class="mb-16">
+            <div class="glass-card p-10">
+                <h2 class="text-3xl font-bold text-white mb-8 section-title">التحليل والاستراتيجية العامة</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div>
+                        <h4 class="text-[#00CED1] font-bold mb-4">الهدف الأساسي:</h4>
+                        <ul class="space-y-3 text-blue-100/80">
+                            <li class="bullet-point">تحقيق مبيعات مباشرة</li>
+                            <li class="bullet-point">زيادة الوعي بالمنتجات الطبية والجمالية</li>
+                            <li class="bullet-point">زيادة التحويلات (Conversions)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-[#00CED1] font-bold mb-4">نقاط القوة:</h4>
+                        <ul class="space-y-3 text-blue-100/80">
+                            <li class="bullet-point">منتجات متخصصة ومرخصة</li>
+                            <li class="bullet-point">موقع إلكتروني / متجر جاهز</li>
+                            <li class="bullet-point">منتجات طبية وجمالية عالية الجودة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audience Section -->
+        <section class="mb-16">
+            <div class="glass-card p-10">
+                <h2 class="text-3xl font-bold text-white mb-8 section-title">الجمهور المستهدف</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h5 class="text-[#00CED1] font-bold mb-3">المناطق المستهدفة:</h5>
+                        <p class="text-sm text-blue-100/70">الرياض، جدة، الدمام، وباقي المناطق</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h5 class="text-[#00CED1] font-bold mb-3">الفئة العمرية والجنس:</h5>
+                        <p class="text-sm text-blue-100/70">من 18 إلى 45 سنة (رجال ونساء)</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-2xl border border-white/10">
+                        <h5 class="text-[#00CED1] font-bold mb-3">الاهتمامات:</h5>
+                        <p class="text-xs text-blue-100/70 leading-relaxed">العناية بالبشرة، حب الشباب، تبييض البشرة، العناية بالشعر، المكملات الغذائية</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform: Google -->
+        <section class="mb-16">
+            <div class="glass-card p-10 border-r-4 border-[#00CED1]">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold text-white">منصة جوجل (Google Ads)</h2>
+                    <div class="text-2xl font-black text-[#00CED1]">الميزانية: 2000 ريال</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-black/20 p-6 rounded-xl">
+                        <h4 class="text-[#00CED1] font-bold mb-3">Shopping Ads (50%)</h4>
+                        <ul class="text-sm space-y-2 text-blue-100/70">
+                            <li>ربط Google Merchant Center</li>
+                            <li>عرض المنتجات مباشرة في نتائج البحث</li>
+                            <li>ظهور الصور والأسعار بشكل واضح</li>
+                        </ul>
+                    </div>
+                    <div class="bg-black/20 p-6 rounded-xl">
+                        <h4 class="text-[#00CED1] font-bold mb-3">Search Ads (50%)</h4>
+                        <ul class="text-sm space-y-2 text-blue-100/70">
+                            <li>استهداف الكلمات ذات نية الشراء</li>
+                            <li>جودة زوار عالية جداً</li>
+                            <li>تكلفة النقرة مرتفعة ولكن النتائج مضمونة</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="text-[10px] bg-white/10 px-2 py-1 rounded">شراء كريم تبييض</span>
+                    <span class="text-[10px] bg-white/10 px-2 py-1 rounded">أفضل مكملات للشعر</span>
+                    <span class="text-[10px] bg-white/10 px-2 py-1 rounded">علاج حب الشباب</span>
+                    <span class="text-[10px] bg-white/10 px-2 py-1 rounded">معاذ فارما</span>
+                </div>
+                <p class="mt-6 text-amber-300 text-sm italic">نصيحة مهمة: ربط إعلانات جوجل بأدوات قياس Tracking Conversion لمعرفة المنتج الأكثر مبيعاً.</p>
+            </div>
+        </section>
+
+        <!-- Platform: Meta -->
+        <section class="mb-16">
+            <div class="glass-card p-10 border-r-4 border-[#00CED1]">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold text-white">منصة ميتا (Instagram & Facebook)</h2>
+                    <div class="text-2xl font-black text-[#00CED1]">الميزانية: 2000 ريال</div>
+                </div>
+                <div class="mb-6">
+                    <p class="text-sm font-bold text-blue-100 mb-2">نوع الحملة: Sales / Conversions</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <span class="platform-badge">المرحلة الأولى (الأسبوع 1 و 2)</span>
+                        <ul class="text-sm space-y-1 text-blue-100/70">
+                            <li>حملات Awareness</li>
+                            <li>فيديو مشاهدة</li>
+                            <li>تجميع بيانات Pixel</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <span class="platform-badge">المرحلة الثانية (الأسبوع 3 و 4)</span>
+                        <ul class="text-sm space-y-1 text-blue-100/70">
+                            <li>حملات مبيعات مباشرة</li>
+                            <li>Catalog Sales</li>
+                            <li>Single Product Ads</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="text-xs text-blue-100/60 leading-relaxed">
+                        <strong>الاستهداف:</strong> نساء مهتمات بالجمال، استهداف واسع (Broad)، تثبيت البكسل أولاً.
+                        <br><strong>المحتوى:</strong> فيديوهات قبل وبعد، صور احترافية، توضيح الفوائد بوضوح.
+                    </div>
+                    <div class="bg-emerald-500/10 p-4 rounded-xl border border-emerald-500/20">
+                        <h5 class="text-emerald-400 font-bold mb-2">WhatsApp Integration</h5>
+                        <p class="text-xs text-emerald-100">زر إرسال رسالة، استشارة مباشرة، زيادة التحويلات.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Platform: TikTok -->
+        <section class="mb-16">
+            <div class="glass-card p-10 border-r-4 border-[#00CED1]">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold text-white">منصة تيك توك (TikTok Ads)</h2>
+                    <div class="text-2xl font-black text-[#00CED1]">الميزانية: 2000 ريال</div>
+                </div>
+                <div class="mb-6">
+                    <p class="text-sm font-bold text-blue-100">نوع الحملة: Website Conversions</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div>
+                        <h4 class="text-[#00CED1] font-bold mb-4">الاستراتيجية: التركيز على الجيل الجديد</h4>
+                        <ul class="text-sm space-y-3 text-blue-100/80">
+                            <li class="bullet-point">فيديوهات قصيرة (15 ثانية)</li>
+                            <li class="bullet-point">محتوى بأسلوب تيك توك الطبيعي</li>
+                            <li class="bullet-point">جذب الانتباه خلال أول 3 ثواني</li>
+                            <li class="bullet-point">استخدام TikTok Creative Center لمعرفة الترندات في السعودية</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="bg-white/5 p-4 rounded-xl">
+                            <h5 class="text-white font-bold mb-2">فكرة الحملة:</h5>
+                            <p class="text-xs text-blue-100/70">تحدي متعلق بالبشرة، تحديات تفاعلية، مشاركة المستخدمين.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl">
+                            <h5 class="text-white font-bold mb-2">المؤثرون الصغار (Micro-influencers):</h5>
+                            <p class="text-xs text-blue-100/70">تقديم عمولة، تصوير المنتج بشكل حقيقي.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="mt-8 text-amber-300 text-xs font-bold">ملاحظة: المنافسة قوية جداً على تيك توك لذلك يجب أن يكون المحتوى جذاب من أول ثانية.</p>
+            </div>
+        </section>
+
+        <!-- Platform: Snapchat -->
+        <section class="mb-16">
+            <div class="glass-card p-10 border-r-4 border-[#00CED1]">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <h2 class="text-2xl font-bold text-white">منصة سناب شات (Snapchat Ads)</h2>
+                    <div class="text-2xl font-black text-[#00CED1]">الميزانية: 2000 ريال</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div>
+                        <h4 class="text-[#00CED1] font-bold mb-4">الأهداف والوسائط:</h4>
+                        <ul class="text-sm space-y-3 text-blue-100/80">
+                            <li class="bullet-point">Lead Generation & Web Conversions</li>
+                            <li class="bullet-point">التركيز على المحتوى المرئي (Motion Graphics)</li>
+                            <li class="bullet-point">فيديوهات عمودية وتعليمية سريعة</li>
+                            <li class="bullet-point">Collection Ads لعرض المنتجات أسفل الفيديو</li>
+                        </ul>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="bg-white/5 p-4 rounded-xl">
+                            <h5 class="text-white font-bold mb-1">الاستهداف الجغرافي:</h5>
+                            <p class="text-xs text-blue-100/60">المدن الرئيسية، Geofencing، ضمان سرعة التوصيل.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl">
+                            <h5 class="text-white font-bold mb-1">جمهور سناب شات:</h5>
+                            <p class="text-xs text-blue-100/60">يميل للترفيه، يفضل المنتجات الجذابة، مهتم بعلاج مشاكل البشرة.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-8 p-6 bg-[#FFFC00]/10 border border-[#FFFC00]/20 rounded-2xl">
+                    <h5 class="text-[#FFFC00] font-bold mb-2">نقاط القوة:</h5>
+                    <p class="text-xs text-blue-100/80 leading-relaxed">منصة قوية جداً في السعودية مع جمهور مخلص، ومناسبة جداً للمنتجات الاستهلاكية والجمالية والمنتجات الخاصة بمشاكل البشرة مثل الحبوب والتصبغات.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Budget Timeline Table -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-center text-white mb-10 section-title">خريطة توزيع الميزانية الزمنية</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-[#00CED1] mb-4 text-center">الأسبوع الأول</h3>
+                    <p class="text-center text-sm font-bold text-white mb-4">مرحلة الاختبار</p>
+                    <ul class="text-xs space-y-2 text-blue-100/70">
+                        <li>• ميزانية لكل منصة: 500 ريال</li>
+                        <li>• تجربة أنواع مختلفة من المحتوى (فيديو، صورة، كاروسيل)</li>
+                    </ul>
+                </div>
+                <div class="glass-card p-8 border-2 border-[#00CED1]">
+                    <h3 class="text-xl font-bold text-[#00CED1] mb-4 text-center">الأسبوع الثاني والثالث</h3>
+                    <p class="text-center text-sm font-bold text-white mb-4">مرحلة التحسين</p>
+                    <ul class="text-xs space-y-2 text-blue-100/70">
+                        <li>• ميزانية لكل منصة: 1500 ريال</li>
+                        <li>• إيقاف الإعلانات الضعيفة</li>
+                        <li>• التركيز على الإعلانات الناجحة</li>
+                    </ul>
+                </div>
+                <div class="glass-card p-8">
+                    <h3 class="text-xl font-bold text-[#00CED1] mb-4 text-center">الأسبوع الرابع</h3>
+                    <p class="text-center text-sm font-bold text-white mb-4">مرحلة التوسع</p>
+                    <ul class="text-xs space-y-2 text-blue-100/70">
+                        <li>• زيادة الميزانية بنسبة 20%</li>
+                        <li>• زيادة الإنفاق على الحملات الناجحة فقط</li>
+                        <li>• الشرط: تحقيق عائد جيد ومبيعات فعلية</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creative Strategy -->
+        <section class="mb-24">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">المحتوى الإبداعي (Creatives) – ماذا نصور؟</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Type 1 -->
+                <div class="glass-card p-8">
+                    <h4 class="text-[#00CED1] font-bold text-lg mb-4 text-center">صور قبل وبعد</h4>
+                    <p class="text-xs text-blue-100/60 mb-4 text-center">أقوى طريقة لبيع منتجات البشرة ومشاكل الجلد. تصوير النتائج الحقيقية بعد أسبوعين.</p>
+                    <div class="text-center text-[10px] text-blue-100/40">Snapchat, Instagram, Facebook</div>
+                </div>
+                <!-- Type 2 -->
+                <div class="glass-card p-8">
+                    <h4 class="text-[#00CED1] font-bold text-lg mb-4 text-center">فيديوهات تعليمية</h4>
+                    <p class="text-xs text-blue-100/60 mb-4 text-center">وجود دكتور أو صيدلي يشرح المشكلة ويقدم الحل لبناء الثقة والمصداقية.</p>
+                    <div class="text-center text-[10px] text-blue-100/40">Google, TikTok, YouTube</div>
+                </div>
+                <!-- Type 3 -->
+                <div class="glass-card p-8">
+                    <h4 class="text-[#00CED1] font-bold text-lg mb-4 text-center">Box Opening</h4>
+                    <p class="text-xs text-blue-100/60 mb-4 text-center">فتح الطرد أمام الكاميرا لعرض جودة التغليف والمنتج وبناء الثقة.</p>
+                    <div class="text-center text-[10px] text-blue-100/40">Instagram, TikTok, Snapchat</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="glass-card p-12 text-center mb-24 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_center,_var(--turquoise)_0%,_transparent_70%)]"></div>
+            <h2 class="text-4xl font-bold text-white mb-8 relative">هل أنتم مستعدون للانطلاق؟</h2>
+            <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" target="_blank" class="whatsapp-btn inline-flex items-center gap-3 text-white font-bold py-4 px-12 rounded-2xl text-xl relative">
+                بدء تنفيذ استراتيجية معاذ فارما
+                <span>💬</span>
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black/40 backdrop-blur-md py-16 px-6 text-center border-t border-white/10">
+        <div class="flex justify-center mb-8">
+            <img src="https://i.ibb.co/CKvQG1F0/file.jpg" alt="Shera3 Logo" class="w-20 h-20 rounded-xl border border-[#00CED1]/30">
+        </div>
+        <p class="text-[#00CED1] font-bold text-xl mb-4">جميع الحقوق محفوظة لدى shera3 agency</p>
+        <p class="text-blue-200/40 text-sm max-w-md mx-auto">
+            خطة تسويق معاذ فارما &copy; 2026
+        </p>
+    </footer>
+
+</body>
+</html>
